@@ -219,7 +219,9 @@ section { padding: 96px 0; }
 .object.is-visible { opacity: 1; transform: none; }
 .object__img {
   height: 190px;
-  background: linear-gradient(135deg, var(--clr-accent-soft), var(--clr-bg-alt));
+  background-color: var(--clr-accent-soft);
+  background-size: cover;
+  background-position: center;
   display: flex; align-items: center; justify-content: center;
   color: var(--clr-accent-dark);
 }
