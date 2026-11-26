@@ -46,6 +46,8 @@
     fd.forEach((v, k) => { payload[k] = v; });
 
     if (payload._gotcha) return;
+    if (!form.querySelector('[name="consent"]')?.checked) { alert('Поставьте галочку согласия на обработку персональных данных'); return; }
+    delete payload.consent;
 
     if (!payload.name || (!payload.phone && !payload.contact)) {
       alert('Заполните имя и контактные данные');
